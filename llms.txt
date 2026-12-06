@@ -1,0 +1,14 @@
+# docs-symbols
+
+> Symbol-anchored source extraction for docs sites: resolve a symbol path through a tree-sitter AST and return its exact span with a position-independent anchor ID. docs-core extension program (SPEC.md REQ-S). Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [docs-symbols](https://docs.rs/docs-symbols): v0.1.1, Symbol-anchored source extraction for docs sites: resolve a symbol path through a tree-sitter AST and return its exact span with a position-independent anchor ID. docs-core extension program (SPEC.md REQ-S)
+
+## Docs
+
+- [docs-symbols site](https://docs-symbols.wyattau.com/)
+- [Source](https://github.com/WyattAu/docs-symbols)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
